@@ -1,0 +1,24 @@
+/* Large container */
+.container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  border: 2px solid black;
+  padding: 20px;
+  margin: 20px;
+}
+
+/* Each small box */
+.box {
+  width: 30%;
+  border: 1px solid gray;
+  padding: 15px;
+  background-color: #756a08;
+  text-align: center;
+}
+
+/* Image styling */
+.box img {
+  max-width: 100%;
+  height: auto;
+}

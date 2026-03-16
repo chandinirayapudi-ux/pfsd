@@ -1,0 +1,19 @@
+button{
+    background-color: black;
+
+}
+*{
+    color:pink;
+    text-align: center;
+    text-transform: capitalize
+}
+#box{
+    background-color: blue;
+    text-align: center;
+    text-transform: uppercase;
+ } 
+.heading{
+    background-color: yellow;
+   text-decoration: underline;
+   line-height: 16px;
+} 
